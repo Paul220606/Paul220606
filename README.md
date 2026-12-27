@@ -3,7 +3,14 @@
   <img alt="Paul Tran, software engineering student at the University of Melbourne. Open to 2027 graduate roles and internships." src="assets/header-light.svg" width="100%">
 </picture>
 
-<p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=20&duration=2800&pause=1400&color=4493F8&center=true&vCenter=true&width=880&height=40&lines=Software+engineering+student+at+UniMelb;Full-stack+web+developer;Computer+vision+intern;Open+to+2027+graduate+roles">
+    <img alt="Software engineering student at UniMelb. Full-stack web developer. Computer vision intern. Open to 2027 graduate roles." src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=20&duration=2800&pause=1400&color=0969DA&center=true&vCenter=true&width=880&height=40&lines=Software+engineering+student+at+UniMelb;Full-stack+web+developer;Computer+vision+intern;Open+to+2027+graduate+roles">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/paultran2201"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-paultran2201-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PGcgZmlsbD0nd2hpdGUnPjxjaXJjbGUgY3g9JzUnIGN5PSc1JyByPScyLjInLz48cmVjdCB4PSczJyB5PSc4LjYnIHdpZHRoPSc0JyBoZWlnaHQ9JzEyJy8+PHBhdGggZD0nTTkuNCA4LjZoMy44djEuN2MuNi0xIDEuOS0yIDMuOS0yIDMuNCAwIDQuMSAyLjIgNC4xIDUuMXY3LjJoLTR2LTYuNGMwLTEuNS0uMS0zLjEtMi0zLjEtMS45IDAtMi4yIDEuNC0yLjIgM3Y2LjVoLTMuOHonLz48L2c+PC9zdmc+"></a>
   <a href="mailto:paultran2201@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-paultran2201%40gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://leetcode.com/u/paul220606/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-paul220606-24292f?style=flat-square&logo=leetcode&logoColor=white"></a>
