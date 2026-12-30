@@ -130,7 +130,7 @@ def header(m):
 # ------------------------------------------------------------------ experience
 EXPERIENCE = [
     ("Nov 2026 – now", "Computer vision intern", "Manufacturing tech company, Vietnam",
-     "Few-shot print-defect detection with DINOv3, prototyped in Python and ported to Rust with Candle."),
+     "Few-shot print-defect detection with DINOv3 in Python."),
     ("2026", "Frontend lead, capstone project", "University of Melbourne, with an industry client",
      "Led the interface of Marker Assist, an AI marking assistant, in a team of six running two-week sprints."),
     ("2024 – 2027", "BSc, Computing and Software Systems", "University of Melbourne",
