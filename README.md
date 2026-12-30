@@ -18,7 +18,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <img alt="Experience: computer vision intern (Dec 2026 to now); frontend lead on a capstone project (2026); BSc Computing and Software Systems, University of Melbourne (2024 to 2027)." src="assets/experience-light.svg" width="100%">
+  <img alt="Experience: computer vision intern (Nov 2026 to now); frontend lead on a capstone project (2026); BSc Computing and Software Systems, University of Melbourne (2024 to 2027)." src="assets/experience-light.svg" width="100%">
 </picture>
 
 <p>
